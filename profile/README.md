@@ -87,3 +87,10 @@ Explore the [public resource library](../public-resources/README.md) for ten pra
 ---
 
 This public repository contains approved general information, not application data or proprietary software. No passwords, identity documents, case records, private integrations, partner agreements or confidential commercial information should be shared here. Last link review: 23 November 2026.
+
+## Press and media reference
+
+- [Public media kit](https://visxaofficial.wordpress.com/press-kit/)
+- [Dated source archive — 2 December 2026](https://github.com/VISXAhq/.github/blob/main/public-resources/press/2026-12-02-media-kit.md)
+
+Historical sources are dated references, not evidence of a current partnership or endorsement.
