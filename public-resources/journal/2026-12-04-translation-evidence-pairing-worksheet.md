@@ -1,0 +1,6 @@
+# Translation evidence pairing | فهرسة المستندات وترجماتها
+4 December 2026. Companion to [Arabic educational exercise](https://visxaofficial.wordpress.com/2026/12/04/translation-evidence-pairing-arabic/).
+Source: [UKVI visiting the UK supporting documents guidance](https://www.gov.uk/government/publications/visitor-visa-guide-to-supporting-documents/guide-to-supporting-documents-visiting-the-uk), updated 8 October 2026, retrieved 4 December 2026. Non-English/Welsh documents require a complete independently verifiable translation with translator identification, contact, signature, date and accuracy confirmation.
+Suggested synthetic worksheet: document ID | original filename | translation filename | original date | translation date | page count | unresolved discrepancy. Pair DOC-01 with DOC-01-TR; mark absent fields for review rather than inventing values. 
+تمرين تعليمي باستخدام ملفات وهمية فقط: اربط كل مستند بترجمته، وراجع الصفحات والتواريخ والبيانات. سجّل الاختلافات ولا تغيّر المستند الأصلي.
+This is organizational support, not eligibility assessment or individualized legal advice. No real applicant documents, required-document promises or outcome claims.
