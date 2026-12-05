@@ -1,0 +1,4 @@
+# Visitor sponsor evidence map — Arabic educational worksheet
+5 December 2026 | [Published article](https://visxaofficial.wordpress.com/2026/12/05/visitor-sponsor-evidence-map-ar/)
+Synthetic scenario: a visitor stays with a friend but pays for transport herself. Make one row per support category: accommodation, travel, living expenses. Record the provider, exact available evidence, and unanswered question. Compare with the applicant's own statements. Never infer commitments or invent missing figures. Do not share personal documents with public AI tools.
+Source: [UKVI visitor guidance](https://www.gov.uk/government/publications/visitor-visa-guide-to-supporting-documents), updated 8 October 2026; reviewed 5 December 2026. General education, no eligibility assessment or outcome guarantee. WordPress confirmed published; anonymous retrieval not confirmed.
